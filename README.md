@@ -1,3 +1,5 @@
+> **This project is no longer maintained.** This repository is archived and read-only. Foundation for Sites continues as [Yeti](https://github.com/foundation/yeti).
+
 # Foundation libsass template
 
 This is a template to start your own project that uses Grunt and libsass!
